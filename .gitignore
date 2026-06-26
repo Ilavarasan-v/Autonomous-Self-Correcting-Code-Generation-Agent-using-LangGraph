@@ -1,0 +1,34 @@
+# ── Virtual environment ──
+.venv/
+venv/
+
+# ── Environment secrets ──
+.env
+
+# ── Python cache ──
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# ── Agent output ──
+runs/
+
+# ── IDE / Editor ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS junk ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Pytest / Coverage ──
+.pytest_cache/
+htmlcov/
+.coverage
